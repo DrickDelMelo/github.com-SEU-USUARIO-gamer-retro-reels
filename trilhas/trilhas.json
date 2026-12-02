@@ -1,0 +1,5 @@
+{
+  "get-tough":    {"arquivo": "get-tough.mp3",    "titulo": "TrackTribe - Get Tough",           "bpm": 129.2, "inicio": 0.12,  "energia": "alta, constante"},
+  "nacht":        {"arquivo": "nacht.mp3",        "titulo": "Nacht",                            "bpm": 117.5, "inicio": 0.42,  "energia": "media, cadenciada"},
+  "badman-tings": {"arquivo": "badman-tings.mp3", "titulo": "Konrad OldMoney - Badman Tings Riddim", "bpm": 152.0, "inicio": 24.13, "energia": "alta; intro calma ate ~24s, por isso comeca em 24.13"}
+}

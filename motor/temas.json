@@ -1,0 +1,58 @@
+{
+  "RECAP SEMANAL": {
+    "dia": "segunda", "badge": "◈ SEMANA EM REVIEW",
+    "c1": "#00fff7", "c2": "#00b4cc", "sombra": "#006680",
+    "bg1": "#001a1f", "bg2": "#000d12", "glow": "rgba(0,220,230,.45)",
+    "padrao": "grid", "fonte_titulo": "Orb", "fonte_apoio": "PS2P",
+    "trilhas": ["get-tough", "nacht"]
+  },
+  "NOSTALGIA FILES": {
+    "dia": "terca", "badge": "🕹️ NOSTALGIA FILES",
+    "c1": "#d4af37", "c2": "#9b59b6", "sombra": "#3a1450",
+    "bg1": "#180820", "bg2": "#0e0910", "glow": "rgba(155,89,182,.5)",
+    "padrao": "grain", "fonte_titulo": "Orb", "fonte_apoio": "VT323",
+    "trilhas": ["nacht"]
+  },
+  "INDIE SPOTLIGHT": {
+    "dia": "quarta", "badge": "▶ INDIE SPOTLIGHT",
+    "c1": "#00ff46", "c2": "#00cc38", "sombra": "#003a10",
+    "bg1": "#000d00", "bg2": "#000500", "glow": "rgba(0,255,70,.28)",
+    "padrao": "matrix", "fonte_titulo": "PS2P", "fonte_apoio": "VT323",
+    "trilhas": ["nacht", "get-tough"]
+  },
+  "THROWBACK THURSDAY": {
+    "dia": "quinta", "badge": "📼 THROWBACK THURSDAY",
+    "c1": "#f3a918", "c2": "#c8843a", "sombra": "#5a3a00",
+    "bg1": "#1a1000", "bg2": "#0f0a00", "glow": "rgba(243,156,18,.4)",
+    "padrao": "grain", "fonte_titulo": "Orb", "fonte_apoio": "VT323",
+    "trilhas": ["nacht", "get-tough"]
+  },
+  "WEEKEND GAMING": {
+    "dia": "sexta", "badge": "🎮 WEEKEND GAMING",
+    "c1": "#00b4ff", "c2": "#ff64c8", "sombra": "#3a1a8a",
+    "bg1": "#0a0520", "bg2": "#05050f", "glow": "rgba(120,80,255,.5)",
+    "padrao": "synth", "fonte_titulo": "Orb", "fonte_apoio": "PS2P",
+    "trilhas": ["badman-tings", "get-tough"]
+  },
+  "HOT TAKES": {
+    "dia": "sabado", "badge": "🔥 HOT TAKES",
+    "c1": "#ff6b35", "c2": "#ffb347", "sombra": "#ff2200",
+    "bg1": "#1a0900", "bg2": "#0f0800", "glow": "rgba(255,107,53,.4)",
+    "padrao": "halftone", "fonte_titulo": "Orb", "fonte_apoio": "PS2P",
+    "trilhas": ["get-tough", "badman-tings"]
+  },
+  "RETRO RANK": {
+    "dia": "domingo", "badge": "🏆 RETRO RANK",
+    "c1": "#ffd700", "c2": "#ff0080", "sombra": "#5a0040",
+    "bg1": "#12001a", "bg2": "#08000f", "glow": "rgba(255,215,0,.3)",
+    "padrao": "rays", "fonte_titulo": "Orb", "fonte_apoio": "PS2P",
+    "trilhas": ["badman-tings", "get-tough"]
+  },
+  "NOTÍCIAS GAMES": {
+    "dia": "qualquer", "badge": "🎮 NOTÍCIAS GAMES",
+    "c1": "#49b6ff", "c2": "#ff6b35", "sombra": "#0a2a4a",
+    "bg1": "#0d0d1a", "bg2": "#0b0b12", "glow": "rgba(42,123,216,.5)",
+    "padrao": "grid", "fonte_titulo": "Orb", "fonte_apoio": "PS2P",
+    "trilhas": ["get-tough", "nacht"]
+  }
+}

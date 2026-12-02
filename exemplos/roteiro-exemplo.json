@@ -1,0 +1,37 @@
+{
+  "tema": "HOT TAKES",
+  "trilha": "badman-tings",
+  "fonte": "THE VERGE / KOTAKU",
+  "cenas": [
+    {
+      "titulo": "O <b>BLADE</b><br>ESTÁ POR<br>UM FIO",
+      "arte": {"tipo": "svg", "svg": "<path d='M540 230 L540 400' stroke='#fff' stroke-width='5'/><rect x='380' y='400' width='320' height='420' rx='10' fill='#1a0a05' stroke='#ff6b35' stroke-width='6'/><path d='M470 650 L540 470 L610 650 Z' fill='none' stroke='#ff2200' stroke-width='8'/><circle cx='540' cy='585' r='22' fill='#ff2200'/><text x='540' y='785' text-anchor='middle' font-family='Orb' font-weight='900' font-size='48' fill='#fff' letter-spacing='6'>BLADE</text>"}
+    },
+    {
+      "titulo": "A XBOX QUER<br>VENDER A <b>ARKANE</b>",
+      "sub": "O ESTÚDIO DE DISHONORED",
+      "arte": {"tipo": "emoji", "valor": "🏚️"}
+    },
+    {
+      "titulo": "A <b>UBISOFT</b><br>TENTOU<br>COMPRAR...",
+      "titulo2": "<i>E PULOU FORA</i>",
+      "arte": {"tipo": "emoji", "valor": "❌"}
+    },
+    {
+      "titulo": "AGORA TEM UM<br><b>COMPRADOR</b><br>MISTERIOSO",
+      "sub": "SE O ACORDO FECHAR,<br>O JOGO SAI EM 2028",
+      "arte": {"tipo": "texto", "valor": "?", "tamanho": 420}
+    },
+    {
+      "titulo": "27 ANOS<br>DE <b>ARKANE</b>",
+      "sub": "ARX FATALIS · DARK MESSIAH<br>· DISHONORED ·",
+      "arte": {"tipo": "texto", "valor": "2002", "tamanho": 260}
+    },
+    {
+      "titulo": "A ARKANE<br>MERECE<br><b>SOBREVIVER?</b>",
+      "titulo2": "<i>COMENTA 👇</i>",
+      "sub": "ME SEGUE PRA MAIS 🔥",
+      "arte": {"tipo": "nenhum"}
+    }
+  ]
+}
