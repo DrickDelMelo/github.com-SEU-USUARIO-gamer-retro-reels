@@ -52,5 +52,6 @@ Comentário fixado: pergunta divisora citando clássicos do gênero.
 
 ## Publicação
 - Reels: até 2 por semana no plano gratuito do Metricool (limite de 20 publicações por mês somando tudo).
-- Horário: entre 10h e 12h no horário do Acre (UTC-5), variando alguns minutos para não parecer automático. Evite 15h no Acre.
+- **Fuso de referência: São Paulo (`America/Sao_Paulo`).** Todos os horários deste repositório e do agendamento usam esse fuso.
+- Horário: entre 12h e 14h (São Paulo), variando alguns minutos para não parecer automático. Evite 17h (São Paulo), que rendia pouco.
 - Antes de agendar, o Reel passa pelo revisor (ver CLAUDE.md).
